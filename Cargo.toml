@@ -1,0 +1,8 @@
+[package]
+name = "swiftseek"
+version = "0.1.0"
+edition = "2024"
+description = "A small parallel literal-search CLI written in Rust"
+license = "MIT"
+
+[dependencies]
